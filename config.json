@@ -1,0 +1,26 @@
+{
+  "model_name": "RFDETRSegSmall",
+  "rfdetr_version": "1.14.0",
+  "resolution": 384,
+  "class_names": [
+    "trunk",
+    "wheel",
+    "hood",
+    "front_bumper",
+    "front_door",
+    "headlight",
+    "windshield",
+    "fender",
+    "back_bumper",
+    "back_door",
+    "tail_light",
+    "back_windshield",
+    "quarter_panel",
+    "grille",
+    "rocker_panel",
+    "license_plate",
+    "roof",
+    "mirror",
+    "side_window"
+  ]
+}
